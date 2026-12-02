@@ -10,3 +10,5 @@ Voici mon site fait par IA simulant un [ou-exclusif](https://lp-chevalier.github
 - Plan 3D suspension à animer
 
 - prêt à imprimer
+
+- rangement éffectué dans le codespace (continuer au fur-et-à-mesure)
