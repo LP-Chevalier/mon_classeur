@@ -1,8 +1,12 @@
 # mon_classeur
 Un dépôt pour gérer mes cours
+
 ![alt text](1257112.jpg)
-Programmes utiles :
 
-Avancements des projets :
+Voici mon site fait par IA simulant un [ou-exclusif](https://lp-chevalier.github.io/Ou-exclusif/) XOR.
 
-AFE éffectuée (voir dossier).
+**Avancements des projets :**
+
+- Plan 3D suspension à animer
+
+- prêt à imprimer
